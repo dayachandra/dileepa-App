@@ -1,0 +1,35 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "dileepa-lakshan",
+          "appId": "1:535166494369:android:ee65efef19257fc73bf2e0",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "dileepa-lakshan",
+          "configurations": {
+            "android": "1:535166494369:android:ee65efef19257fc73bf2e0",
+            "windows": "1:535166494369:web:99b63289c22b606d3bf2e0"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "535166494369",
+    "project_id": "dileepa-lakshan",
+    "storage_bucket": "dileepa-lakshan.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:535166494369:android:ee65efef19257fc73bf2e0",
+        "android_client_info": {
+          "package_name": "com.example.dileepa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNeFfhDLYJ6yXkIJkLDN_3NaN4jbIMids"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
